@@ -56,6 +56,7 @@ ollama
 ```
 
 You'll be prompted to run a model or connect Ollama to your existing agents or applications such as `Claude Code`, `OpenClaw`, `OpenCode` , `Codex`, `Copilot`,  and more.
+-光电子领域：支持光电子行业数据集的本地微调，适合研发人员快熟部署领域模型
 
 ### Coding
 
